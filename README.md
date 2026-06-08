@@ -11,7 +11,7 @@ Determinar qual plano gera mais receita para orientar o orçamento de publicidad
 📓 **[megaline_mba_projeto.ipynb](./megaline_mba_projeto.ipynb)** — projeto completo (Etapas 1–5)
 
 Visualização interativa no nbviewer:
-https://nbviewer.org/github/CaioBorges-05/megaline-mba-projeto/blob/main/megaline_mba_projeto.ipynb
+https://nbviewer.org/github/CaioBorges-05/megaline-mba-projeto/blob/master/megaline_mba_projeto.ipynb
 
 ## Principais conclusões
 
