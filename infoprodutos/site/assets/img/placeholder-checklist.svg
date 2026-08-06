@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#14141A"/>
+  <rect x="24" y="24" width="352" height="192" rx="8" fill="none" stroke="#B8963E" stroke-width="2"/>
+  <text x="200" y="70" font-family="Georgia, serif" font-size="18" fill="#B8963E" text-anchor="middle">MÉTODO 360</text>
+  <g fill="none" stroke="#1E9E6B" stroke-width="3" stroke-linecap="round">
+    <rect x="55" y="100" width="16" height="16" rx="3"/>
+    <path d="M58 108 l4 4 l7 -8"/>
+    <rect x="55" y="128" width="16" height="16" rx="3"/>
+    <path d="M58 136 l4 4 l7 -8"/>
+    <rect x="55" y="156" width="16" height="16" rx="3"/>
+  </g>
+  <rect x="85" y="103" width="220" height="10" rx="3" fill="#F6F4EE"/>
+  <rect x="85" y="131" width="180" height="10" rx="3" fill="#F6F4EE"/>
+  <rect x="85" y="159" width="200" height="10" rx="3" fill="#8A8778"/>
+  <text x="200" y="200" font-family="Arial, sans-serif" font-size="13" fill="#D8D4C8" text-anchor="middle">Checklist de Diagnóstico de Funil</text>
+</svg>

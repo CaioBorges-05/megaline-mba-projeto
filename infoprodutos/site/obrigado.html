@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pedido confirmado — Método 360</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .wrap { max-width: 680px; margin: 0 auto; padding: 56px 24px 90px; text-align: center; }
+  .check-circle {
+    width: 64px; height:64px; border-radius:50%; background: var(--green); color:#fff;
+    display:flex; align-items:center; justify-content:center; font-size:32px; margin: 0 auto 18px;
+  }
+  .offer-card { background:#fff; border: 2px solid var(--gold); border-radius: 14px; padding: 30px; margin-top: 36px; text-align:left; }
+  .offer-card .price { font-family:Georgia,serif; font-size:32px; color:var(--dark); margin: 10px 0; }
+  .offer-card .old { text-decoration:line-through; color:var(--stone); font-size:17px; margin-right:8px; }
+  .btn-secondary { background: transparent; border: 1px solid var(--line); color: var(--stone) !important; padding: 12px 20px; border-radius:8px; text-decoration:none; font-size:14px; display:inline-block; margin-top:10px;}
+  #downsell, #final { display:none; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="logo">CAIO <span>BORGES</span></a>
+</nav>
+
+<div class="wrap">
+
+  <div id="confirmation">
+    <div class="check-circle">✓</div>
+    <h1 id="confirmTitle" style="font-size:26px;">Pedido confirmado!</h1>
+    <p style="color:var(--stone);">Seu Checklist de Diagnóstico de Funil (e o bônus, se você adicionou) chega no seu e-mail em poucos minutos. Verifique também a caixa de spam.</p>
+  </div>
+
+  <div class="offer-card" id="upsell">
+    <span class="kicker" style="color:var(--gold);">Oferta única — só aparece agora</span>
+    <h2>Enquanto seu diagnóstico está sendo preparado...</h2>
+    <p>Você acabou de dar o primeiro passo. Pra já sair aplicando a solução completa — atração, qualificação, oferta, condução, fechamento e métricas — leve agora o método inteiro, com <strong>20% de desconto exclusivo por ter comprado o checklist</strong>:</p>
+    <div class="price"><span class="old">R$ 47</span>R$ 37</div>
+    <a href="#" class="btn" onclick="goToUpsellCheckout(); return false;" style="width:100%;text-align:center;">Sim, quero o Método 360 completo</a>
+    <div style="text-align:center;">
+      <a href="#" class="btn-secondary" onclick="declineUpsell(); return false;">Não, obrigado — continuar</a>
+    </div>
+  </div>
+
+  <div class="offer-card" id="downsell" style="border-color:var(--line);">
+    <span class="kicker" style="color:var(--green);">Última oferta</span>
+    <h2>Sem problema. Que tal só a planilha?</h2>
+    <p>A <strong>Planilha de Métricas de Funil</strong> te ajuda a acompanhar CAC, LTV, ticket médio e taxa de conversão toda semana — sem precisar do método completo agora.</p>
+    <div class="price">R$ 27</div>
+    <a href="#" class="btn" onclick="goToDownsellCheckout(); return false;" style="width:100%;text-align:center;">Quero a planilha</a>
+    <div style="text-align:center;">
+      <a href="#" class="btn-secondary" onclick="showFinal(); return false;">Não, finalizar por aqui</a>
+    </div>
+  </div>
+
+  <div id="final">
+    <div class="check-circle">🎉</div>
+    <h2>Tudo certo!</h2>
+    <p style="color:var(--stone);">Fique de olho no seu e-mail. Enquanto isso, siga @caioborges360 no Instagram pra conteúdo diário sobre growth, funis e vendas.</p>
+    <a href="https://instagram.com/caioborges360" target="_blank" rel="noopener" class="btn">Seguir no Instagram</a>
+    <p style="margin-top:24px;"><a href="index.html" style="color:var(--stone);font-size:13px;">Voltar ao site</a></p>
+  </div>
+
+</div>
+
+<script>
+  // TODO(config): trocar pelas URLs reais de checkout de upsell/downsell no Hotmart/Kiwify
+  const UPSELL_CHECKOUT_URL = "https://pay.hotmart.com/SEU-PRODUTO-EBOOK-UPSELL-AQUI";
+  const DOWNSELL_CHECKOUT_URL = "https://pay.hotmart.com/SEU-PRODUTO-PLANILHA-AQUI";
+
+  const params = new URLSearchParams(window.location.search);
+  const name = params.get('name');
+  if (name) {
+    document.getElementById('confirmTitle').textContent = `Pedido confirmado, ${decodeURIComponent(name)}!`;
+  }
+
+  function goToUpsellCheckout() { window.location.href = UPSELL_CHECKOUT_URL; }
+  function goToDownsellCheckout() { window.location.href = DOWNSELL_CHECKOUT_URL; }
+
+  function declineUpsell() {
+    document.getElementById('upsell').style.display = 'none';
+    document.getElementById('downsell').style.display = 'block';
+  }
+  function showFinal() {
+    document.getElementById('downsell').style.display = 'none';
+    document.getElementById('final').style.display = 'block';
+  }
+</script>
+
+</body>
+</html>

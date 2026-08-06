@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finalizar Pedido — Método 360</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .checkout-wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 100px; }
+  .order-summary { background:#fff; border:1px solid var(--line); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+  .order-item { display:flex; justify-content:space-between; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .order-item:last-child { border-bottom:none; }
+  .bump-box {
+    border: 2px dashed var(--gold); background: #FFFCF3; border-radius: 12px; padding: 18px; margin: 20px 0;
+    display:flex; gap:14px; align-items:flex-start;
+  }
+  .bump-box input { margin-top: 4px; width: 18px; height: 18px; }
+  .bump-box .bump-title { font-weight: 700; color: var(--dark); }
+  .total-row { display:flex; justify-content:space-between; font-size: 20px; font-weight:700; color: var(--dark); padding-top: 12px; margin-top: 8px; border-top: 2px solid var(--dark); }
+  form label { display:block; font-family:Arial,sans-serif; font-size: 13px; font-weight:600; margin: 14px 0 6px; color: var(--dark); }
+  form input { width:100%; padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; font-size: 15px; font-family: Arial, sans-serif; }
+  .secure-note { display:flex; align-items:center; gap:8px; font-family:Arial,sans-serif; font-size:12.5px; color: var(--stone); margin-top: 14px; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="logo">CAIO <span>BORGES</span></a>
+</nav>
+
+<div class="checkout-wrap">
+  <span class="kicker">Finalizar pedido</span>
+  <h1 style="font-size:28px;">Confirme seu pedido</h1>
+
+  <div class="order-summary">
+    <div class="order-item">
+      <span>Checklist de Diagnóstico de Funil</span>
+      <strong>R$ 14,90</strong>
+    </div>
+    <div class="order-item" id="bumpLineItem" style="display:none;">
+      <span>+ Kit de 50 Scripts de Vendas</span>
+      <strong>R$ 19,00</strong>
+    </div>
+    <div class="total-row">
+      <span>Total</span>
+      <span id="totalValue">R$ 14,90</span>
+    </div>
+  </div>
+
+  <div class="bump-box">
+    <input type="checkbox" id="bumpCheckbox" onchange="updateTotal()">
+    <div>
+      <div class="bump-title">🔥 Adicione o Kit de 50 Scripts de Vendas por apenas +R$ 19,00</div>
+      <p style="margin:6px 0 0;font-size:14px;color:var(--stone);">Frases prontas de abertura, qualificação, quebra de objeção e fechamento — pra usar hoje mesmo no WhatsApp e no Direct.</p>
+    </div>
+  </div>
+
+  <form id="checkoutForm">
+    <label for="name">Nome completo</label>
+    <input type="text" id="name" name="name" required placeholder="Seu nome completo">
+
+    <label for="email">E-mail (é pra ele que enviamos seu material)</label>
+    <input type="email" id="email" name="email" required placeholder="seuemail@exemplo.com">
+
+    <label for="whatsapp">WhatsApp (opcional)</label>
+    <input type="tel" id="whatsapp" name="whatsapp" placeholder="(00) 00000-0000">
+
+    <button type="submit" class="btn" style="width:100%;margin-top:24px;">Finalizar no ambiente seguro de pagamento →</button>
+    <div class="secure-note">🔒 Pagamento processado por Hotmart/Kiwify · PIX, cartão e boleto · ambiente criptografado</div>
+    <div class="btn-microcopy" style="text-align:center;margin-top:10px;">Garantia incondicional de 7 dias</div>
+  </form>
+</div>
+
+<script>
+  const BASE_PRICE = 14.90;
+  const BUMP_PRICE = 19.00;
+
+  // TODO(config): substitua pelas URLs reais de checkout hospedado no Hotmart/Kiwify
+  // depois de cadastrar cada produto/oferta na plataforma escolhida.
+  const CHECKOUT_URL_BASE = "https://pay.hotmart.com/SEU-PRODUTO-CHECKLIST-AQUI";
+  const CHECKOUT_URL_WITH_BUMP = "https://pay.hotmart.com/SEU-PRODUTO-CHECKLIST-COM-BUMP-AQUI";
+
+  function updateTotal() {
+    const bump = document.getElementById('bumpCheckbox').checked;
+    document.getElementById('bumpLineItem').style.display = bump ? 'flex' : 'none';
+    const total = BASE_PRICE + (bump ? BUMP_PRICE : 0);
+    document.getElementById('totalValue').textContent =
+      'R$ ' + total.toFixed(2).replace('.', ',');
+  }
+
+  document.getElementById('checkoutForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    const bump = document.getElementById('bumpCheckbox').checked;
+    const name = encodeURIComponent(document.getElementById('name').value);
+    const email = encodeURIComponent(document.getElementById('email').value);
+    // Em produção: redirecionar para o checkout hospedado no Hotmart/Kiwify,
+    // passando nome/e-mail como parâmetros pré-preenchidos quando a plataforma suportar.
+    const destino = bump ? CHECKOUT_URL_WITH_BUMP : CHECKOUT_URL_BASE;
+    window.location.href = `obrigado.html?bump=${bump}&name=${name}`;
+    // Trocar a linha acima por: window.location.href = `${destino}?name=${name}&email=${email}`;
+  });
+</script>
+
+</body>
+</html>

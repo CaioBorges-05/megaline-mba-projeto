@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Método 360 — O Funil que Vende Todos os Dias</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: #232228;
+    margin: 0;
+    font-size: 12.5pt;
+    line-height: 1.6;
+  }
+  .sans { font-family: Arial, Helvetica, sans-serif; }
+  section { page-break-after: always; padding: 22mm 20mm; min-height: 257mm; position: relative; }
+  section:last-child { page-break-after: auto; }
+
+  /* CAPA */
+  .cover {
+    background: #14141A;
+    color: #F6F4EE;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30mm 20mm;
+  }
+  .cover .kicker {
+    font-family: Arial, sans-serif;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #B8963E;
+    font-size: 11pt;
+    margin-bottom: 18px;
+  }
+  .cover h1 {
+    font-size: 40pt;
+    line-height: 1.15;
+    margin: 0 0 14px 0;
+    max-width: 90%;
+  }
+  .cover .sub {
+    font-family: Arial, sans-serif;
+    font-size: 13pt;
+    color: #D8D4C8;
+    max-width: 80%;
+    margin-bottom: 40px;
+  }
+  .cover .author {
+    font-family: Arial, sans-serif;
+    border-top: 1px solid #B8963E;
+    padding-top: 14px;
+    font-size: 12pt;
+    letter-spacing: 1px;
+  }
+  .cover .author strong { color: #B8963E; }
+
+  h2.chapter-title {
+    font-size: 22pt;
+    color: #14141A;
+    border-bottom: 3px solid #B8963E;
+    padding-bottom: 10px;
+    margin-bottom: 22px;
+  }
+  .kicker-small {
+    font-family: Arial, sans-serif;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #1E9E6B;
+    font-size: 9.5pt;
+    margin-bottom: 6px;
+  }
+  p { margin: 0 0 12px 0; text-align: justify; }
+  ul, ol { margin: 0 0 14px 0; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  .callout {
+    background: #F6F4EE;
+    border-left: 4px solid #B8963E;
+    padding: 14px 18px;
+    font-family: Arial, sans-serif;
+    font-size: 11pt;
+    margin: 16px 0;
+  }
+  .callout strong { color: #14141A; }
+  .stat-row {
+    display: flex;
+    gap: 12px;
+    margin: 18px 0;
+    font-family: Arial, sans-serif;
+  }
+  .stat {
+    background: #14141A;
+    color: #F6F4EE;
+    flex: 1;
+    padding: 12px;
+    text-align: center;
+    border-radius: 4px;
+  }
+  .stat .num { color: #B8963E; font-size: 18pt; font-weight: bold; display: block; }
+  .stat .label { font-size: 8pt; color: #D8D4C8; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-family: Arial, sans-serif; font-size: 10.5pt; }
+  th, td { border: 1px solid #D8D4C8; padding: 8px 10px; text-align: left; }
+  th { background: #14141A; color: #F6F4EE; }
+  .page-footer {
+    position: absolute; bottom: 12mm; left: 20mm; right: 20mm;
+    font-family: Arial, sans-serif; font-size: 8pt; color: #8A8778;
+    display: flex; justify-content: space-between;
+    border-top: 1px solid #D8D4C8; padding-top: 6px;
+  }
+  .toc-item { display: flex; justify-content: space-between; font-family: Arial, sans-serif; padding: 10px 0; border-bottom: 1px dotted #D8D4C8; }
+</style>
+</head>
+<body>
+
+<!-- CAPA -->
+<section class="cover">
+  <div class="kicker">Método 360</div>
+  <h1>O Funil que<br>Vende Todos os Dias</h1>
+  <div class="sub">Como transformar contato em cliente com um sistema — não com sorte.</div>
+  <div class="author">por <strong>CAIO BORGES</strong><br>18+ anos liderando receita em operações internacionais · CMO na Doris</div>
+</section>
+
+<!-- SUMÁRIO -->
+<section>
+  <div class="kicker-small">Sumário</div>
+  <h2 class="chapter-title">Índice</h2>
+  <div class="toc-item"><span>Introdução — Por que sistema, não sorte</span><span>03</span></div>
+  <div class="toc-item"><span>Capítulo 1 — Os 5 vazamentos mais comuns de um funil</span><span>04</span></div>
+  <div class="toc-item"><span>Capítulo 2 — Topo de funil: atrair o contato certo</span><span>06</span></div>
+  <div class="toc-item"><span>Capítulo 3 — Qualificação: separar curioso de comprador</span><span>08</span></div>
+  <div class="toc-item"><span>Capítulo 4 — A oferta: tripwire, carro-chefe e upsell</span><span>10</span></div>
+  <div class="toc-item"><span>Capítulo 5 — Condução da conversa e quebra de objeção</span><span>12</span></div>
+  <div class="toc-item"><span>Capítulo 6 — Fechamento: gatilhos éticos de decisão</span><span>14</span></div>
+  <div class="toc-item"><span>Capítulo 7 — Métricas: o que olhar toda semana</span><span>16</span></div>
+  <div class="toc-item"><span>Capítulo 8 — IA aplicada à venda</span><span>18</span></div>
+  <div class="toc-item"><span>Capítulo 9 — Seu funil em 7 dias: plano de ação</span><span>19</span></div>
+  <div class="toc-item"><span>Próximos passos</span><span>21</span></div>
+</section>
+
+<!-- INTRODUÇÃO -->
+<section>
+  <div class="kicker-small">Introdução</div>
+  <h2 class="chapter-title">Por que sistema, não sorte</h2>
+  <p>Passei os últimos 18 anos dentro de operações comerciais de grande porte — da liderança de marketing e vendas na FGL Sports/SportChek, no Canadá, à frente de Business Intelligence na federação de futebol da Dinamarca, passando por um projeto de expansão de marca com o FC Barcelona na América Latina. Hoje sou CMO da Doris, aplicando growth orientado por dados e inteligência artificial no dia a dia.</p>
+  <p>Em todos esses lugares — grandes ou pequenos, esportivos ou corporativos — o padrão se repetiu: negócio nenhum cresce de forma consistente por sorte ou por "dom natural pra vendas". Cresce porque alguém desenhou o caminho entre o primeiro contato e o fechamento, e depois mediu, ajustou e repetiu esse caminho.</p>
+  <div class="stat-row">
+    <div class="stat"><span class="num">10×</span><span class="label">crescimento de receita no 1º ano ao criar uma área de Growth do zero</span></div>
+    <div class="stat"><span class="num">+200%</span><span class="label">expansão de mercado endereçável (TAM)</span></div>
+    <div class="stat"><span class="num">+127%</span><span class="label">crescimento de Lifetime Value (LTV)</span></div>
+  </div>
+  <p>Este e-book não é uma coleção de "dicas de marketing". É a versão compacta do mesmo raciocínio de arquitetura de receita que usei em operações de milhões de dólares — adaptado para quem ainda não tem um time de RevOps, mas precisa vender todos os dias: dono de negócio local, profissional autônomo, quem está começando a vender pelo Instagram e pelo WhatsApp.</p>
+  <div class="callout"><strong>O que você vai construir até o fim deste material:</strong> um funil simples, com etapas claras, script de condução, oferta estruturada em camadas (tripwire → produto principal → upsell) e um painel de métricas pra saber, toda semana, se está funcionando.</div>
+</section>
+
+<!-- CAP 1 -->
+<section>
+  <div class="kicker-small">Capítulo 1</div>
+  <h2 class="chapter-title">Os 5 vazamentos mais comuns de um funil</h2>
+  <p>Antes de construir qualquer coisa nova, eu sempre faço o mesmo exercício com uma operação: mapear onde o dinheiro está vazando. Na grande maioria dos negócios pequenos e médios que analisei, os vazamentos se repetem:</p>
+  <ol>
+    <li><strong>Tráfego sem filtro.</strong> Atrair qualquer pessoa, em vez de atrair quem tem o problema que você resolve. Volume alto, conversão baixa.</li>
+    <li><strong>Sem qualificação.</strong> Tratar todo contato como se estivesse no mesmo nível de decisão — o curioso recebe o mesmo discurso do pronto-pra-comprar.</li>
+    <li><strong>Oferta única.</strong> Um preço, um produto, nenhuma porta de entrada barata nem nenhum degrau acima. Quem não compra o produto principal simplesmente some.</li>
+    <li><strong>Condução improvisada.</strong> Cada conversa de venda é reinventada na hora, sem script nem resposta pronta pra objeção mais comum.</li>
+    <li><strong>Zero métrica.</strong> Ninguém sabe, em número, quantos contatos viram conversa, quantas conversas viram venda, nem quanto custa adquirir um cliente.</li>
+  </ol>
+  <div class="callout"><strong>Diagnóstico rápido:</strong> se você não consegue responder "quantos contatos eu preciso pra fechar uma venda?" com um número aproximado, seu funil tem pelo menos um desses vazamentos agora.</div>
+  <p>Os próximos capítulos corrigem, um a um, cada um desses pontos — na ordem em que o dinheiro efetivamente flui: atração, qualificação, oferta, condução, fechamento e medição.</p>
+</section>
+
+<!-- CAP 2 -->
+<section>
+  <div class="kicker-small">Capítulo 2</div>
+  <h2 class="chapter-title">Topo de funil: atrair o contato certo</h2>
+  <p>Atrair muita gente é fácil. Atrair a pessoa certa é o trabalho real. Antes de pensar em anúncio, em conteúdo ou em promoção, responda três perguntas sobre quem você quer do outro lado da conversa:</p>
+  <ul>
+    <li><strong>Qual dor específica ela sente hoje?</strong> Não a dor genérica da categoria — a dor no dia a dia dela.</li>
+    <li><strong>O que ela já tentou que não resolveu?</strong> Isso vira o gancho do seu conteúdo: "se você já tentou X e não funcionou...".</li>
+    <li><strong>O que ela precisa ver de você pra confiar?</strong> Prova, autoridade, resultado de outra pessoa parecida com ela.</li>
+  </ul>
+  <p>Na prática, isso muda completamente o que você publica. Em vez de conteúdo genérico de "dicas", cada peça de conteúdo — post, story, anúncio — deve nomear a dor específica e mostrar, de forma curta, que existe um caminho pra sair dela. Esse é o papel do topo de funil: filtrar, não só atrair.</p>
+  <div class="callout"><strong>Regra prática:</strong> se o mesmo conteúdo poderia ter sido publicado por qualquer concorrente seu, ele não está filtrando ninguém — está só gerando ruído.</div>
+  <p>O canal (Instagram, WhatsApp, indicação, anúncio pago) importa menos do que essa clareza. Um perfil de Instagram pequeno com conteúdo cirúrgico converte mais do que um perfil grande com conteúdo genérico.</p>
+</section>
+
+<!-- CAP 3 -->
+<section>
+  <div class="kicker-small">Capítulo 3</div>
+  <h2 class="chapter-title">Qualificação: separar curioso de comprador</h2>
+  <p>Todo contato que chega até você está em um de três estágios: <strong>curioso</strong> (está só olhando), <strong>interessado</strong> (já reconhece o problema, ainda não decidiu resolver agora) ou <strong>pronto</strong> (quer resolver, só falta a oferta certa). Tratar os três da mesma forma é o segundo maior vazamento de funil que existe.</p>
+  <p>Uma qualificação simples pode ser feita com 2 a 3 perguntas, respondidas por mensagem antes de qualquer proposta:</p>
+  <ol>
+    <li>"O que te trouxe até aqui hoje?" — identifica a dor real, na fala da própria pessoa.</li>
+    <li>"Você já tentou resolver isso de outra forma?" — revela o nível de urgência e o histórico de frustração.</li>
+    <li>"Se a gente resolver isso, o que muda pra você?" — conecta a solução ao resultado que importa pra ela, não pro seu produto.</li>
+  </ol>
+  <div class="callout"><strong>Por que isso funciona:</strong> nas operações que liderei, qualificação estruturada foi, sistematicamente, a alavanca mais barata pra aumentar taxa de conversão — mais barata que qualquer investimento em mídia.</div>
+  <p>Quem responde com detalhe e urgência vira prioridade imediata. Quem responde de forma vaga entra em uma sequência de nutrição — conteúdo, prova social, reengajamento — até estar pronto.</p>
+</section>
+
+<!-- CAP 4 -->
+<section>
+  <div class="kicker-small">Capítulo 4</div>
+  <h2 class="chapter-title">A oferta: tripwire, carro-chefe e upsell</h2>
+  <p>Um erro comum em negócios pequenos é ter uma única oferta, com um único preço, pra qualquer pessoa. Isso obriga quem ainda não confia totalmente em você a dar um salto grande demais — e a maioria simplesmente não dá.</p>
+  <p>A estrutura que uso — e que apliquei na construção da linha de produtos deste próprio material — tem três camadas:</p>
+  <table>
+    <tr><th>Camada</th><th>Papel</th><th>Exemplo</th></tr>
+    <tr><td><strong>Entrada (tripwire)</strong></td><td>Baixo risco, baixo preço, resolve uma dor pequena e imediata</td><td>Checklist, diagnóstico, mini-guia</td></tr>
+    <tr><td><strong>Carro-chefe</strong></td><td>A transformação principal que você promete</td><td>Curso, mentoria, produto completo</td></tr>
+    <tr><td><strong>Upsell / expansão</strong></td><td>Aprofunda ou acelera o resultado de quem já comprou</td><td>Ferramenta, planilha, acompanhamento</td></tr>
+  </table>
+  <p>Cada camada existe pra remover um nível diferente de resistência. A entrada existe pra gerar a primeira prova de confiança — a pessoa paga pouco, mas paga, e sente na prática que você entrega o que promete. O carro-chefe é onde a transformação de verdade acontece. O upsell é oferecido só pra quem já decidiu confiar em você, no momento de maior disposição — logo após a primeira compra.</p>
+  <div class="callout"><strong>Erro a evitar:</strong> empilhar produtos sem lógica entre eles. Cada camada deve puxar naturalmente pra próxima — o tripwire deve deixar claro qual problema maior ainda falta resolver, que é exatamente o que o carro-chefe resolve.</div>
+</section>
+
+<!-- CAP 5 -->
+<section>
+  <div class="kicker-small">Capítulo 5</div>
+  <h2 class="chapter-title">Condução da conversa e quebra de objeção</h2>
+  <p>Depois que a pessoa está qualificada, a conversa de vendas tem uma estrutura simples que se repete em qualquer canal — WhatsApp, Direct, ligação:</p>
+  <ol>
+    <li><strong>Reconhecer a dor com as palavras dela</strong> (não com o seu jargão).</li>
+    <li><strong>Mostrar que existe caminho</strong> — sem ainda entregar a solução completa de graça.</li>
+    <li><strong>Apresentar a oferta certa pro estágio dela</strong> (ver Capítulo 4).</li>
+    <li><strong>Responder a objeção real</strong>, não a objeção genérica.</li>
+    <li><strong>Pedir a decisão</strong> — de forma direta, sem se desculpar por vender.</li>
+  </ol>
+  <p>As objeções mais comuns têm um padrão: "tá caro", "preciso pensar", "não é o momento". Na prática, quase nunca são sobre preço — são sobre risco percebido. Por isso a resposta mais eficaz não é dar desconto, é reduzir risco: garantia, prova de outros casos parecidos, ou quebrar a oferta em um passo menor (voltar pra camada de entrada).</p>
+  <div class="callout">O <strong>Kit de 50 Scripts de Vendas e Quebra de Objeção</strong>, disponível separadamente, traz frases prontas pra cada uma dessas etapas, adaptadas pra WhatsApp e Direct.</div>
+</section>
+
+<!-- CAP 6 -->
+<section>
+  <div class="kicker-small">Capítulo 6</div>
+  <h2 class="chapter-title">Fechamento: gatilhos éticos de decisão</h2>
+  <p>Fechar uma venda não é convencer alguém a comprar algo que não precisa — é remover a última barreira de quem já decidiu, na cabeça, que precisa, mas ainda não tomou a ação. Os gatilhos que uso são sempre baseados em fato, nunca em pressão artificial:</p>
+  <ul>
+    <li><strong>Escassez real:</strong> vagas, estoque ou tempo limitados de verdade — nunca inventados.</li>
+    <li><strong>Prova social específica:</strong> um resultado de alguém parecido com quem está decidindo agora.</li>
+    <li><strong>Custo de adiar:</strong> o que continua acontecendo (ou deixando de acontecer) enquanto a decisão não é tomada.</li>
+    <li><strong>Facilidade da primeira ação:</strong> tornar o próximo passo tão simples quanto possível — um clique, um PIX, uma confirmação.</li>
+  </ul>
+  <div class="callout"><strong>Princípio que uso em qualquer operação, grande ou pequena:</strong> gatilho ético não cria uma necessidade que não existe — ele só torna visível uma decisão que a pessoa já estava adiando.</div>
+</section>
+
+<!-- CAP 7 -->
+<section>
+  <div class="kicker-small">Capítulo 7</div>
+  <h2 class="chapter-title">Métricas: o que olhar toda semana</h2>
+  <p>Você não precisa de um painel complexo pra começar — precisa de quatro números, olhados toda semana, na mesma hora:</p>
+  <table>
+    <tr><th>Métrica</th><th>O que mede</th><th>Por que importa</th></tr>
+    <tr><td>Taxa de conversão por etapa</td><td>% que avança de um estágio pro próximo</td><td>Mostra exatamente onde está o vazamento</td></tr>
+    <tr><td>CAC (Custo de Aquisição)</td><td>Quanto custa transformar um contato em cliente</td><td>Sem isso, você não sabe se está lucrando de verdade</td></tr>
+    <tr><td>Ticket médio</td><td>Quanto cada cliente gasta, em média</td><td>Mostra se seu upsell está funcionando</td></tr>
+    <tr><td>LTV (Lifetime Value)</td><td>Quanto um cliente gera ao longo do tempo, não só na 1ª compra</td><td>Justifica investir mais em atrair cada novo cliente</td></tr>
+  </table>
+  <p>Na Certta, a combinação de segmentação, marketing de ciclo de vida e arquitetura de fidelidade levou o LTV a crescer 127%. A lógica é a mesma em qualquer escala: cliente satisfeito que compra de novo vale mais do que cliente novo — e custa muito menos pra manter do que pra conquistar.</p>
+  <div class="callout">A <strong>Planilha de Métricas de Funil</strong>, vendida separadamente, já vem com essas quatro métricas prontas pra você só preencher os números da semana.</div>
+</section>
+
+<!-- CAP 8 -->
+<section>
+  <div class="kicker-small">Capítulo 8</div>
+  <h2 class="chapter-title">IA aplicada à venda</h2>
+  <p>Nos últimos anos, integrar análise preditiva e inteligência artificial às operações comerciais deixou de ser diferencial de grande empresa — hoje qualquer negócio pode aplicar o mesmo princípio, em escala menor. Três usos práticos e imediatos:</p>
+  <ul>
+    <li><strong>Qualificação assistida:</strong> usar IA pra pré-analisar respostas de contato e sugerir o estágio de qualificação (curioso, interessado, pronto).</li>
+    <li><strong>Geração de conteúdo de topo de funil:</strong> criar variações de conteúdo testando ângulos diferentes da mesma dor, com mais velocidade.</li>
+    <li><strong>Análise de padrão de objeção:</strong> revisar conversas de venda perdidas e identificar, com IA, qual objeção mais se repete — pra ajustar a oferta ou o script antes da próxima conversa.</li>
+  </ul>
+  <div class="callout">O objetivo nunca é substituir a conversa humana no fechamento — é remover trabalho repetitivo antes dela, pra você chegar em cada conversa já sabendo com quem está falando.</div>
+</section>
+
+<!-- CAP 9 -->
+<section>
+  <div class="kicker-small">Capítulo 9</div>
+  <h2 class="chapter-title">Seu funil em 7 dias: plano de ação</h2>
+  <table>
+    <tr><th>Dia</th><th>Ação</th></tr>
+    <tr><td>1</td><td>Responder as 3 perguntas do Capítulo 2 sobre quem você quer atrair.</td></tr>
+    <tr><td>2</td><td>Revisar seu conteúdo atual — cortar o que não filtra ninguém.</td></tr>
+    <tr><td>3</td><td>Escrever as 3 perguntas de qualificação do Capítulo 3 e passar a usá-las em todo contato novo.</td></tr>
+    <tr><td>4</td><td>Estruturar sua oferta em camadas (entrada, carro-chefe, upsell) como no Capítulo 4.</td></tr>
+    <tr><td>5</td><td>Montar seu roteiro de condução de conversa e respostas às 3 objeções mais comuns.</td></tr>
+    <tr><td>6</td><td>Definir seus 4 números da semana (Capítulo 7) e criar uma planilha simples pra acompanhar.</td></tr>
+    <tr><td>7</td><td>Rodar o funil com os próximos 10 contatos e revisar o que travou.</td></tr>
+  </table>
+  <p>Sistema não é sobre perfeição na primeira semana — é sobre ter uma estrutura fixa o suficiente pra você conseguir medir e melhorar, em vez de reinventar tudo a cada conversa.</p>
+</section>
+
+<!-- ENCERRAMENTO -->
+<section>
+  <div class="kicker-small">Próximos passos</div>
+  <h2 class="chapter-title">Continue construindo seu sistema</h2>
+  <p>Este material te dá a arquitetura completa. Pra colocar em prática mais rápido, dois complementos foram criados especificamente pra isso:</p>
+  <div class="callout"><strong>Kit de 50 Scripts de Vendas e Quebra de Objeção</strong> — frases prontas pra cada etapa do Capítulo 5, adaptadas pra WhatsApp e Direct.</div>
+  <div class="callout"><strong>Planilha de Métricas de Funil</strong> — as 4 métricas do Capítulo 7 prontas, com gráfico automático de evolução semanal.</div>
+  <p style="margin-top:30px;">Obrigado por chegar até aqui. Se este material te ajudar a fechar uma venda a mais essa semana, ele já se pagou.</p>
+  <p><strong>Caio Borges</strong><br><span class="sans" style="color:#8A8778;font-size:10pt;">Método 360 · caioborges.com.br</span></p>
+</section>
+
+</body>
+</html>
