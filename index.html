@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caio Borges — Marketing, AI & Growth Architect</title>
+<meta name="description" content="Caio Borges — Marketing, AI & Growth Architect. 18+ years, 300+ projects, 5 countries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#0a0a0b;
+    --black-2:#141416;
+    --red:#c8102e;
+    --red-dark:#7a0c1e;
+    --red-glow:rgba(200,16,46,.35);
+    --gold:#c8a35a;
+    --gold-dim:#8f7a4d;
+    --off:#f5efe0;
+    --off-dim:#d8cfb8;
+    --ink:#171512;
+    --max:1120px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--off);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--red);color:var(--off);}
+  h1,h2,h3{font-family:'Fraunces',serif;margin:0;}
+  a{color:inherit;}
+  img{max-width:100%;display:block;}
+
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+
+  /* ---------- crest / signature motif ---------- */
+  .crest{width:34px;height:38px;flex-shrink:0;}
+  .crest path{fill:none;stroke:var(--gold);stroke-width:1.4;}
+  .crest .star{fill:var(--gold);stroke:none;}
+
+  .eyebrow{
+    display:flex;align-items:center;gap:12px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--gold-dim);
+    margin-bottom:18px;
+  }
+  .eyebrow .line{height:1px;flex:1;background:linear-gradient(90deg,var(--gold-dim),transparent);}
+
+  .section-title{
+    font-size:clamp(28px,4vw,42px);
+    font-weight:600;
+    letter-spacing:-0.01em;
+    color:var(--black);
+  }
+  .section-kicker{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--red-dark);
+    margin:0 0 8px;
+  }
+  section{padding:96px 0;position:relative;}
+  section + section{border-top:1px solid rgba(23,21,18,.08);}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:
+      repeating-linear-gradient(115deg, rgba(200,16,46,.10) 0 2px, transparent 2px 64px),
+      radial-gradient(circle at 82% 8%, rgba(200,16,46,.28), transparent 45%),
+      linear-gradient(180deg,var(--black) 0%, var(--black-2) 100%);
+    color:var(--off);
+    padding:64px 0 0;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;left:0;right:0;bottom:0;height:6px;
+    background:linear-gradient(90deg,var(--red-dark),var(--red) 20%,var(--gold) 50%,var(--red) 80%,var(--red-dark));
+  }
+  .hero-top{
+    display:flex;justify-content:space-between;align-items:center;
+    padding-bottom:56px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.15em;color:var(--off-dim);text-transform:uppercase;}
+  .hero-nav{display:flex;gap:26px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;}
+  .hero-nav a{text-decoration:none;color:var(--off-dim);border-bottom:1px solid transparent;padding-bottom:3px;transition:.2s;}
+  .hero-nav a:hover{color:var(--gold);border-color:var(--gold);}
+  @media(max-width:720px){.hero-nav{display:none;}}
+
+  .hero-name{
+    font-size:clamp(56px,11vw,132px);
+    font-weight:700;
+    line-height:.92;
+    letter-spacing:-0.01em;
+    color:var(--off);
+  }
+  .hero-name .accent{color:var(--red);}
+  .hero-role{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:clamp(12px,1.5vw,15px);
+    letter-spacing:.16em;text-transform:uppercase;
+    color:var(--gold);
+    margin:20px 0 26px;
+  }
+  .hero-tagline{
+    font-size:clamp(18px,2.4vw,24px);
+    max-width:680px;
+    color:var(--off-dim);
+    font-weight:400;line-height:1.5;
+    font-family:'Fraunces',serif;font-weight:400;font-style:italic;
+  }
+  .hero-founder{
+    margin-top:22px;font-size:14px;color:var(--off-dim);
+    font-family:'IBM Plex Mono',monospace;letter-spacing:.02em;
+  }
+  .hero-founder b{color:var(--off);font-weight:600;}
+
+  /* scoreboard */
+  .scoreboard{
+    margin-top:60px;
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    border-top:1px solid rgba(245,239,224,.15);
+  }
+  .score-cell{
+    padding:22px 14px;
+    border-right:1px solid rgba(245,239,224,.15);
+    text-align:left;
+  }
+  .score-cell:last-child{border-right:none;}
+  .score-num{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:clamp(20px,2.6vw,30px);
+    font-weight:600;
+    color:var(--gold);
+    line-height:1;
+  }
+  .score-label{
+    margin-top:8px;font-size:10.5px;letter-spacing:.06em;
+    color:var(--off-dim);text-transform:uppercase;line-height:1.3;
+  }
+  @media(max-width:900px){
+    .scoreboard{grid-template-columns:repeat(3,1fr);}
+    .score-cell{border-bottom:1px solid rgba(245,239,224,.15);}
+  }
+  @media(max-width:480px){.scoreboard{grid-template-columns:repeat(2,1fr);}}
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start;}
+  @media(max-width:820px){.about-grid{grid-template-columns:1fr;gap:36px;}}
+  .about-body p{font-size:17px;line-height:1.75;color:#2c2822;margin:0 0 18px;}
+  .flag-strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;}
+  .flag-pill{
+    font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.06em;
+    background:var(--black);color:var(--off);
+    padding:8px 14px;border-radius:999px;
+    border:1px solid var(--gold-dim);
+  }
+  .about-side{
+    background:var(--black);color:var(--off);
+    padding:32px;border-radius:4px;
+    border-top:3px solid var(--red);
+  }
+  .about-side h3{font-size:15px;color:var(--gold);font-family:'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px;font-weight:500;}
+  .about-side ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.9;color:var(--off-dim);}
+  .about-side li::marker{color:var(--red);}
+
+  /* ---------- CAREER LINEUP ---------- */
+  .lineup{margin-top:44px;display:flex;flex-direction:column;}
+  .lineup-item{
+    display:grid;grid-template-columns:74px 1fr;gap:26px;
+    padding:30px 0;border-top:1px solid rgba(23,21,18,.12);
+  }
+  .lineup-item:last-child{border-bottom:1px solid rgba(23,21,18,.12);}
+  .shirt-num{
+    width:58px;height:58px;border-radius:50%;
+    background:var(--black);color:var(--gold);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'IBM Plex Mono',monospace;font-size:20px;font-weight:600;
+    border:2px solid var(--red);
+  }
+  .lineup-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:10px;}
+  .lineup-role{font-family:'Fraunces',serif;font-weight:600;font-size:21px;color:var(--black);}
+  .lineup-period{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--red-dark);letter-spacing:.03em;white-space:nowrap;}
+  .lineup-org{font-size:14.5px;color:#5a5346;margin-bottom:10px;}
+  .lineup-org b{color:var(--ink);font-weight:600;}
+  .lineup-highlight{font-size:15px;line-height:1.65;color:#3a3630;max-width:760px;}
+
+  /* ---------- CASES ---------- */
+  .case-grid{margin-top:44px;display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
+  @media(max-width:760px){.case-grid{grid-template-columns:1fr;}}
+  .case-card{
+    background:var(--off);
+    border:1px solid rgba(23,21,18,.14);
+    border-left:4px solid var(--red);
+    padding:26px 28px;
+  }
+  .case-card h4{font-family:'Fraunces',serif;font-size:19px;font-weight:600;margin-bottom:4px;}
+  .case-loc{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--gold-dim);letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px;}
+  .case-card p{font-size:14.5px;line-height:1.65;color:#3a3630;margin:0;}
+  .case-stat{
+    display:inline-block;margin-top:14px;
+    font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:15px;
+    color:var(--red);
+  }
+
+  /* ---------- EDUCATION ---------- */
+  .edu-list{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px;}
+  @media(max-width:760px){.edu-list{grid-template-columns:1fr;}}
+  .edu-item{padding:18px 0;border-top:1px solid rgba(23,21,18,.12);}
+  .edu-item:nth-last-child(-n+1){border-bottom:1px solid rgba(23,21,18,.12);}
+  .edu-degree{font-weight:600;font-size:16px;font-family:'Fraunces',serif;}
+  .edu-school{font-size:13.5px;color:var(--red-dark);margin-top:3px;}
+  .edu-meta{font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8a8272;margin-top:5px;letter-spacing:.03em;}
+
+  .current-badge{
+    display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:10px;
+    background:var(--red);color:var(--off);padding:3px 8px;border-radius:3px;
+    letter-spacing:.08em;margin-left:8px;vertical-align:middle;text-transform:uppercase;
+  }
+
+  /* ---------- SKILLS ---------- */
+  .skill-block{margin-top:36px;}
+  .skill-block h4{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--red-dark);margin-bottom:16px;
+  }
+  .pillbox{display:flex;flex-wrap:wrap;gap:9px;}
+  .pill{
+    font-size:13px;padding:8px 15px;border-radius:999px;
+    border:1px solid rgba(23,21,18,.2);
+    color:var(--ink);background:#fff;
+  }
+  .pill.gold{border-color:var(--gold);background:var(--gold);color:var(--black);font-weight:600;}
+  .pill.dark{background:var(--black);color:var(--off);border-color:var(--black);}
+
+  .comp-grid{margin-top:20px;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  @media(max-width:900px){.comp-grid{grid-template-columns:repeat(2,1fr);}}
+  .comp-card{padding:20px 0;}
+  .comp-card h5{font-family:'Fraunces',serif;font-size:15.5px;font-weight:600;margin-bottom:10px;color:var(--red);}
+  .comp-card p{font-size:13px;line-height:1.6;color:#4a453b;margin:0;}
+
+  /* ---------- SERVICES ---------- */
+  .services-wrap{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px;}
+  .service-pill{
+    font-family:'IBM Plex Mono',monospace;font-size:12.5px;
+    border:1px solid var(--black);padding:10px 16px;
+    position:relative;background:#fff;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background:var(--black);color:var(--off);
+    padding:80px 0 40px;
+  }
+  .footer-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;}
+  @media(max-width:720px){.footer-grid{grid-template-columns:1fr;}}
+  footer h2{color:var(--off);font-size:clamp(30px,5vw,46px);}
+  .footer-avail{
+    margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:12px;
+    color:var(--gold);letter-spacing:.05em;
+  }
+  .contact-list{list-style:none;margin:0;padding:0;font-size:15px;}
+  .contact-list li{padding:12px 0;border-top:1px solid rgba(245,239,224,.15);display:flex;justify-content:space-between;gap:16px;}
+  .contact-list li:last-child{border-bottom:1px solid rgba(245,239,224,.15);}
+  .contact-list span:first-child{color:var(--off-dim);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;}
+  .contact-list a{text-decoration:none;color:var(--off);}
+  .contact-list a:hover{color:var(--gold);}
+  .footer-bottom{
+    margin-top:56px;padding-top:24px;border-top:1px solid rgba(245,239,224,.15);
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+    font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--off-dim);letter-spacing:.05em;
+  }
+
+  ::-webkit-scrollbar{width:10px;}
+  ::-webkit-scrollbar-track{background:var(--off);}
+  ::-webkit-scrollbar-thumb{background:var(--red-dark);}
+
+  @media (prefers-reduced-motion: no-preference){
+    .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease, transform .7s ease;}
+    .reveal.in{opacity:1;transform:none;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-top">
+      <div class="brand">
+        <svg class="crest" viewBox="0 0 200 200"><rect x="10" y="10" width="180" height="180" rx="30" fill="#0a0a0b" stroke="#c8a35a" stroke-width="5"/><circle cx="100" cy="102" r="70" fill="none" stroke="#c8a35a" stroke-width="3.5" stroke-dasharray="330 440" stroke-linecap="round" opacity="0.55" transform="rotate(-58 100 102)"/><rect x="52" y="112" width="15" height="40" rx="3.5" fill="#c8102e"/><rect x="77" y="88" width="15" height="64" rx="3.5" fill="#d0682f"/><rect x="102" y="58" width="15" height="94" rx="3.5" fill="#c8a35a"/><line x1="109" y1="58" x2="152" y2="70" stroke="#c8a35a" stroke-width="3.5" opacity="0.85"/><line x1="152" y1="70" x2="166" y2="112" stroke="#c8a35a" stroke-width="3.5" opacity="0.85"/><circle cx="152" cy="70" r="9" fill="#c8102e"/><circle cx="166" cy="112" r="7" fill="#c8a35a"/><circle cx="109" cy="58" r="7" fill="#f5efe0"/></svg>
+        Caio Borges — Portfolio
+      </div>
+      <nav class="hero-nav">
+        <a href="#about">Profile</a>
+        <a href="#lineup">Career</a>
+        <a href="#cases">Results</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <h1 class="hero-name">CAIO<br><span class="accent">BORGES</span></h1>
+    <div class="hero-role">Performance Marketing · Growth Hacking · Sales · BI · AI</div>
+    <p class="hero-tagline">Marketing, AI &amp; Growth Architect — nearly two decades turning data into revenue, across Brazil, Canada, Denmark, Italy and Spain.</p>
+    <div class="hero-founder"><b>Caio Borges Consulting</b><sup style="font-size:10px;">®</sup> — currently based in São Paulo, Brazil</div>
+
+    <div class="scoreboard">
+      <div class="score-cell"><div class="score-num">R$50M+</div><div class="score-label">Revenue Generated</div></div>
+      <div class="score-cell"><div class="score-num">300+</div><div class="score-label">End-to-End Projects</div></div>
+      <div class="score-cell"><div class="score-num">18+</div><div class="score-label">Years of Experience</div></div>
+      <div class="score-cell"><div class="score-num">5</div><div class="score-label">Countries Worked In</div></div>
+      <div class="score-cell"><div class="score-num">10×</div><div class="score-label">Revenue Growth, Year One</div></div>
+      <div class="score-cell"><div class="score-num">+200%</div><div class="score-label">TAM Expansion</div></div>
+      <div class="score-cell"><div class="score-num">+127%</div><div class="score-label">Customer LTV Growth</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow"><span>01 — The Pitch</span><span class="line"></span></div>
+    <div class="about-grid">
+      <div class="about-body reveal">
+        <h2 class="section-title" style="margin-bottom:22px;">Nearly two decades mastering the science of marketing — and, more recently, the science of AI.</h2>
+        <p>Caio has led 300+ marketing, sales and business-growth projects, mostly across Europe, Canada and Latin America — generating ROI, lowering CAC, mastering 15+ acquisition channels, and delivering under pressure and defiant deadlines.</p>
+        <p>He builds sharp, cost-effective, highly customizable and heavily AI-driven Revenue Architecture frameworks — deployed across more than 50 different industries, always working backwards from long-term success. Fast-paced, ever-changing environments are where he thrives.</p>
+        <p>He has set up and developed high-performance Marketing, Sales, BI and RevOps teams from scratch across Europe, Canada and Latin America — and along the way, has mentored the career paths of countless teammates, partners and friends.</p>
+        <div class="flag-strip">
+          <span class="flag-pill">🇧🇷 Brazil</span>
+          <span class="flag-pill">🇨🇦 Canada</span>
+          <span class="flag-pill">🇩🇰 Denmark</span>
+          <span class="flag-pill">🇮🇹 Italy</span>
+          <span class="flag-pill">🇪🇸 Spain</span>
+        </div>
+      </div>
+      <div class="about-side reveal">
+        <h3>Languages</h3>
+        <ul>
+          <li>Portuguese — Native</li>
+          <li>English — Fluent</li>
+          <li>Spanish — Fluent</li>
+          <li>French — Fluent</li>
+          <li>Italian — Fluent</li>
+        </ul>
+        <h3 style="margin-top:26px;">Core Identity</h3>
+        <ul>
+          <li>Performance Marketing</li>
+          <li>Growth Hacking</li>
+          <li>Sales &amp; Revenue Architecture</li>
+          <li>Business Intelligence</li>
+          <li>AI-Driven Marketing</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CAREER LINEUP ================= -->
+<section id="lineup">
+  <div class="wrap">
+    <div class="eyebrow"><span>02 — Career Lineup</span><span class="line"></span></div>
+    <p class="section-kicker">Global commercial leadership, 2010 – present</p>
+    <h2 class="section-title">Ten years across boardrooms, stadiums and start-ups.</h2>
+
+    <div class="lineup">
+
+      <div class="lineup-item reveal">
+        <div class="shirt-num">01</div>
+        <div>
+          <div class="lineup-head">
+            <div class="lineup-role">Career Mentor &amp; 1:1 Consultant — Marketing, Growth, Sales, RevOps, Revenue Architecture, Content Marketing &amp; AI-Driven Growth · CMO &amp; CRO Mentorship</div>
+            <div class="lineup-period">Jan 2026 – Present</div>
+          </div>
+          <div class="lineup-org"><b>Caio Borges Consulting</b><sup style="font-size:9px;">®</sup> · Remote / São Paulo, Brazil</div>
+          <div class="lineup-highlight">One-on-one mentorship and advisory for founders, marketers and executives — covering Growth Hacking, Sales, RevOps and Revenue Architecture, Content Marketing, and AI-Driven Growth, plus dedicated CMO &amp; CRO mentorship for leaders stepping into commercial-executive roles.</div>
+        </div>
+      </div>
+
+      <div class="lineup-item reveal">
+        <div class="shirt-num">02</div>
+        <div>
+          <div class="lineup-head">
+            <div class="lineup-role">Chief of Sales &amp; Marketing — Revenue Generation System</div>
+            <div class="lineup-period">Jan 2018 – Jan 2026 · 8 yrs</div>
+          </div>
+          <div class="lineup-org"><b>FGL Sports Ltd</b> (SportChek) · Vancouver, Canada</div>
+          <div class="lineup-highlight">Delivered 10× revenue growth in the first operating year through a full-funnel commercial strategy spanning digital, retail and partnership channels. Architected a Growth function from inception, deployed enterprise OKR/KPI governance across 10+ channels, and integrated AI-powered predictive analytics that lifted conversion rates quarter over quarter.</div>
+        </div>
+      </div>
+
+      <div class="lineup-item reveal">
+        <div class="shirt-num">03</div>
+        <div>
+          <div class="lineup-head">
+            <div class="lineup-role">Chief of Marketing &amp; Sales</div>
+            <div class="lineup-period">Jan 2018 – Jul 2022 · 4 yrs 7 mo</div>
+          </div>
+          <div class="lineup-org"><b>Certta</b> · Vancouver, Canada</div>
+          <div class="lineup-highlight">Led the brand's international expansion, spearheading a Total Addressable Market grown by over 200% through new territory penetration and strategic partnerships, and engineering integrated B2B/B2C strategies that lifted Customer Lifetime Value by 127%.</div>
+        </div>
+      </div>
+
+      <div class="lineup-item reveal">
+        <div class="shirt-num">04</div>
+        <div>
+          <div class="lineup-head">
+            <div class="lineup-role">Head of Business Intelligence</div>
+            <div class="lineup-period">Dec 2015 – Jan 2018 · 2 yrs 2 mo</div>
+          </div>
+          <div class="lineup-org"><b>Dansk Boldspil-Union (DBU)</b> — Danish Football Union · Copenhagen, Denmark</div>
+          <div class="lineup-highlight">Served as principal strategic intelligence partner for Latin American and North American commercial markets, developing analytical frameworks that bridged data science and boardroom decision-making across 50+ competencies.</div>
+        </div>
+      </div>
+
+      <div class="lineup-item reveal">
+        <div class="shirt-num">05</div>
+        <div>
+          <div class="lineup-head">
+            <div class="lineup-role">Project Manager — Growth, BI &amp; Data</div>
+            <div class="lineup-period">2013 – 2015 · 2 yrs 8 mo</div>
+          </div>
+          <div class="lineup-org"><b>FC Barcelona</b> · Barcelona, Spain</div>
+          <div class="lineup-highlight">One of the professionals responsible for management, business development, intelligence and data analysis behind the club's market-penetration and brand-expansion strategy across Latin America — a network of 1,000,000+ athletes, professionals, business partners and stakeholders worldwide.</div>
+        </div>
+      </div>
+
+      <div class="lineup-item reveal">
+        <div class="shirt-num">06</div>
+        <div>
+          <div class="lineup-head">
+            <div class="lineup-role">Head of Marketing &amp; Communications · Project Director</div>
+            <div class="lineup-period">May 2013 – Dec 2015</div>
+          </div>
+          <div class="lineup-org"><b>Grupo KLEFER</b> (Klefer Sports Marketing) · Rio de Janeiro &amp; Latin America, Brazil</div>
+          <div class="lineup-highlight">Directed sponsorship acquisition and brand activation at major national and international sports championships, managing multi-stakeholder campaigns under high-pressure environments with tight timelines and executive reporting.</div>
+        </div>
+      </div>
+
+      <div class="lineup-item reveal">
+        <div class="shirt-num">07</div>
+        <div>
+          <div class="lineup-head">
+            <div class="lineup-role">Head of SMO</div>
+            <div class="lineup-period">Aug 2011 – May 2012</div>
+          </div>
+          <div class="lineup-org"><b>ELOGIA</b> (Viko Group) · Barcelona, Spain</div>
+          <div class="lineup-highlight">Responsible for managing the social media profiles of the agency's full client roster.</div>
+        </div>
+      </div>
+
+      <div class="lineup-item reveal">
+        <div class="shirt-num">08</div>
+        <div>
+          <div class="lineup-head">
+            <div class="lineup-role">Sales and Marketing Coordinator</div>
+            <div class="lineup-period">Apr 2010 – Aug 2011</div>
+          </div>
+          <div class="lineup-org"><b>ELOGIA</b> (Viko Group) · Barcelona, Spain</div>
+          <div class="lineup-highlight">Early-career commercial and marketing coordination role that launched Caio's international path in sports and agency marketing.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CASES / RESULTS ================= -->
+<section id="cases">
+  <div class="wrap">
+    <div class="eyebrow"><span>03 — Match Reports</span><span class="line"></span></div>
+    <p class="section-kicker">Selected results</p>
+    <h2 class="section-title">Numbers that made the boardroom pay attention.</h2>
+
+    <div class="case-grid">
+      <div class="case-card reveal">
+        <h4>Full-funnel Growth from Scratch</h4>
+        <div class="case-loc">FGL Sports Ltd (SportChek) · Vancouver, Canada</div>
+        <p>Built a Growth function from inception — acquisition, retention and monetization systems compounding returns at scale — with enterprise OKR/KPI governance and AI-driven predictive analytics across 10+ channels.</p>
+        <span class="case-stat">10× revenue growth, year one</span>
+      </div>
+      <div class="case-card reveal">
+        <h4>International Market Expansion</h4>
+        <div class="case-loc">Certta · Vancouver, Canada</div>
+        <p>Scalable go-to-market playbook combining demand generation, sales enablement and account-based marketing, compressing pipeline velocity and unlocking new territories.</p>
+        <span class="case-stat">+200% TAM · +127% LTV</span>
+      </div>
+      <div class="case-card reveal">
+        <h4>Boardroom-Grade Intelligence</h4>
+        <div class="case-loc">Dansk Boldspil-Union (DBU) · Copenhagen, Denmark</div>
+        <p>Analytical intelligence frameworks bridging data science and executive decision-making for LATAM and North American commercial markets.</p>
+        <span class="case-stat">52+ competencies deployed</span>
+      </div>
+      <div class="case-card reveal">
+        <h4>LATAM Brand Expansion</h4>
+        <div class="case-loc">FC Barcelona · Barcelona, Spain</div>
+        <p>Business development, intelligence and data analysis behind the club's push into Latin America, supporting a global network of over a million stakeholders.</p>
+        <span class="case-stat">1M+ athletes, partners &amp; stakeholders</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education">
+  <div class="wrap">
+    <div class="eyebrow"><span>04 — Academic Formation</span><span class="line"></span></div>
+    <p class="section-kicker">Degrees, diplomas &amp; continuous learning</p>
+    <h2 class="section-title">Five international formations, one relentless curiosity.</h2>
+
+    <div class="edu-list">
+      <div class="edu-item reveal">
+        <div class="edu-degree">MBA Executive — Data Science, Machine Learning &amp; AI <span class="current-badge">In Progress</span></div>
+        <div class="edu-school">TripleTen</div>
+        <div class="edu-meta">2026 – 2027</div>
+      </div>
+      <div class="edu-item reveal">
+        <div class="edu-degree">Post-Graduate Diploma — Business Intelligence &amp; Marketing</div>
+        <div class="edu-school">Seneca Polytechnic · Toronto &amp; Vancouver, Canada</div>
+        <div class="edu-meta">2016 – 2019</div>
+      </div>
+      <div class="edu-item reveal">
+        <div class="edu-degree">MBA — Management &amp; Business Intelligence</div>
+        <div class="edu-school">Trevisan Escola de Negócios · São Paulo, Brazil</div>
+        <div class="edu-meta">2013 – 2014</div>
+      </div>
+      <div class="edu-item reveal">
+        <div class="edu-degree">Doctor of Science — Marketing</div>
+        <div class="edu-school">Alma Mater Studiorum — Università di Bologna, Italy</div>
+        <div class="edu-meta">2011 – 2012</div>
+      </div>
+      <div class="edu-item reveal">
+        <div class="edu-degree">Social Media Marketing Program — Erasmus World</div>
+        <div class="edu-school">Alma Mater Studiorum — Università di Bologna, Italy</div>
+        <div class="edu-meta">2011 – 2012</div>
+      </div>
+      <div class="edu-item reveal">
+        <div class="edu-degree">Bachelor of Marketing / Communications</div>
+        <div class="edu-school">UFRJ — Universidade Federal do Rio de Janeiro, Brazil</div>
+        <div class="edu-meta">2007 – 2012</div>
+      </div>
+      <div class="edu-item reveal">
+        <div class="edu-degree">Associate's Degree — Communication &amp; Media Studies</div>
+        <div class="edu-school">Faculdade FACHA, Brazil</div>
+        <div class="edu-meta">2006 – 2007</div>
+      </div>
+      <div class="edu-item reveal">
+        <div class="edu-degree">AI Coding, Vibe Coding, Automations &amp; LLMs <span class="current-badge">In Progress</span></div>
+        <div class="edu-school">NoCode StartUp — Brazil's largest ecosystem for Claude Code, n8n &amp; Lovable</div>
+        <div class="edu-meta">2025 – 2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="wrap">
+    <div class="eyebrow"><span>05 — The Tactics Board</span><span class="line"></span></div>
+    <p class="section-kicker">Competencies &amp; stack</p>
+    <h2 class="section-title">Where analytical rigor meets creative commercial instinct.</h2>
+
+    <div class="comp-grid">
+      <div class="comp-card reveal">
+        <h5>Growth &amp; Revenue Architecture</h5>
+        <p>Revenue Operations (RevOps) · CRO · P&amp;L Ownership · Pipeline Architecture · GTM Strategy · Demand Generation · CAC / LTV Optimization · Pricing Strategy</p>
+      </div>
+      <div class="comp-card reveal">
+        <h5>AI &amp; Data Intelligence</h5>
+        <p>AI-Driven Marketing · Business Intelligence · Predictive Analytics · Marketing Attribution · Data Storytelling · Performance Dashboards</p>
+      </div>
+      <div class="comp-card reveal">
+        <h5>Executive Leadership</h5>
+        <p>C-Suite Stakeholder Management · Board Reporting · OKR/KPI Frameworks · Cross-functional Leadership · Organizational Scaling · Strategic Planning · M&amp;A Commercial Due Diligence</p>
+      </div>
+      <div class="comp-card reveal">
+        <h5>Brand &amp; Market Authority</h5>
+        <p>Global Brand Architecture · B2B &amp; B2C · Sponsorship &amp; Partnerships · Integrated Campaigns · Social Media · Corporate Communications</p>
+      </div>
+    </div>
+
+    <div class="skill-block reveal">
+      <h4>Essential Skills for 2030 (WEF Framework)</h4>
+      <div class="pillbox">
+        <span class="pill gold">AI &amp; Big Data</span>
+        <span class="pill gold">Technological Literacy</span>
+        <span class="pill">Resilience, Flexibility &amp; Agility</span>
+        <span class="pill">Analytical Thinking</span>
+        <span class="pill">Creative Thinking</span>
+        <span class="pill">Curiosity &amp; Continuous Learning</span>
+        <span class="pill">Leadership &amp; Social Influence</span>
+        <span class="pill">Talent Management</span>
+        <span class="pill">Systems Thinking</span>
+        <span class="pill">Motivation &amp; Self-Awareness</span>
+        <span class="pill">Empathy &amp; Active Listening</span>
+        <span class="pill">Customer Orientation &amp; Service</span>
+      </div>
+    </div>
+
+    <div class="skill-block reveal">
+      <h4>AI &amp; Automation Stack</h4>
+      <div class="pillbox">
+        <span class="pill dark">Claude &amp; Claude Code</span>
+        <span class="pill dark">ChatGPT</span>
+        <span class="pill dark">Gemini</span>
+        <span class="pill dark">Perplexity</span>
+        <span class="pill dark">NotebookLM</span>
+        <span class="pill dark">Cursor</span>
+        <span class="pill dark">Lovable</span>
+        <span class="pill dark">Replit</span>
+        <span class="pill dark">Base44</span>
+        <span class="pill dark">Framer</span>
+        <span class="pill dark">Notion</span>
+        <span class="pill dark">Granola</span>
+        <span class="pill dark">Wispr</span>
+        <span class="pill dark">Manus</span>
+        <span class="pill dark">HeyGen</span>
+        <span class="pill dark">Synthesia</span>
+        <span class="pill dark">ElevenLabs</span>
+        <span class="pill dark">Descript</span>
+        <span class="pill dark">Opus Clip</span>
+        <span class="pill dark">Gamma</span>
+        <span class="pill dark">Beehiiv</span>
+        <span class="pill dark">Kling · Veo · Suno</span>
+        <span class="pill dark">n8n</span>
+        <span class="pill dark">Make</span>
+        <span class="pill dark">Zapier</span>
+        <span class="pill dark">Supabase</span>
+        <span class="pill dark">Apollo</span>
+        <span class="pill dark">ActiveCampaign</span>
+        <span class="pill dark">RD Station</span>
+        <span class="pill dark">HubSpot AI</span>
+      </div>
+    </div>
+
+    <div class="skill-block reveal">
+      <h4>Advisory &amp; Consulting Services</h4>
+      <div class="services-wrap">
+        <span class="service-pill">Business Consulting</span>
+        <span class="service-pill">Project Management</span>
+        <span class="service-pill">Marketing Strategy</span>
+        <span class="service-pill">Strategic Planning</span>
+        <span class="service-pill">Career Development Coaching</span>
+        <span class="service-pill">Lead Generation</span>
+        <span class="service-pill">Marketing Consulting</span>
+        <span class="service-pill">Business Data Analysis</span>
+        <span class="service-pill">Leadership Development</span>
+        <span class="service-pill">Demand Generation</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER / CONTACT ================= -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="eyebrow"><span style="color:var(--gold-dim)">06 — Full Time</span><span class="line"></span></div>
+        <h2>Let's build the<br>next result together.</h2>
+        <div class="footer-avail">AVAILABLE FOR WORK — BRAZIL · ON-SITE · HYBRID · REMOTE</div>
+      </div>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:caio.borgesdeo@gmail.com">caio.borgesdeo@gmail.com</a></li>
+        <li><span>Phone</span><a href="tel:+5521988832525">+55 (21) 98883-5225</a></li>
+        <li><span>LinkedIn</span><a href="https://linkedin.com/in/caioborges" target="_blank" rel="noopener">linkedin.com/in/caioborges</a></li>
+        <li><span>Based in</span><span>São Paulo, Brazil</span></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span style="display:flex;align-items:center;gap:10px;">
+        <svg width="22" height="22" viewBox="0 0 200 200"><rect x="10" y="10" width="180" height="180" rx="30" fill="#0a0a0b" stroke="#c8a35a" stroke-width="5"/><circle cx="100" cy="102" r="70" fill="none" stroke="#c8a35a" stroke-width="3.5" stroke-dasharray="330 440" stroke-linecap="round" opacity="0.55" transform="rotate(-58 100 102)"/><rect x="52" y="112" width="15" height="40" rx="3.5" fill="#c8102e"/><rect x="77" y="88" width="15" height="64" rx="3.5" fill="#d0682f"/><rect x="102" y="58" width="15" height="94" rx="3.5" fill="#c8a35a"/><line x1="109" y1="58" x2="152" y2="70" stroke="#c8a35a" stroke-width="3.5" opacity="0.85"/><line x1="152" y1="70" x2="166" y2="112" stroke="#c8a35a" stroke-width="3.5" opacity="0.85"/><circle cx="152" cy="70" r="9" fill="#c8102e"/><circle cx="166" cy="112" r="7" fill="#c8a35a"/><circle cx="109" cy="58" r="7" fill="#f5efe0"/></svg>
+        © 2026 Caio Borges Consulting®
+      </span>
+      <span>Performance Marketing · Growth Hacking · Sales · BI · AI</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const els = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+    },{threshold:.12});
+    els.forEach(el=>io.observe(el));
+  } else {
+    els.forEach(el=>el.classList.add('in'));
+  }
+</script>
+</body>
+</html>
